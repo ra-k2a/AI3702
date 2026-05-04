@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<launch>
+
+
+
+    <node name="gen3_gripper_command" pkg="gen3_teleoperation" type="gen3_gripper_command" output="screen">
+    </node>
+
+    <param name="robot_description" textfile="$(find kortex_description)/robots/gen3.urdf" />
+    <node name="simulation_control" pkg="gen3_teleoperation" type="simulation_control" output="screen">
+    </node>
+
+
+
+</launch>

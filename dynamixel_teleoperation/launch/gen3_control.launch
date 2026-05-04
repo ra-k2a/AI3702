@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<launch>
+
+    <node name="gen3_control" pkg="gen3_teleoperation" type="gen3_control" output="screen">
+
+        <param name="scale" value="1" />
+
+    </node>
+
+</launch>

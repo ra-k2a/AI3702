@@ -1,0 +1,17 @@
+# 编译与构建文件
+build/
+devel/
+install/
+.catkin_workspace
+CMakeLists.txt.user
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 编辑器与系统配置
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
